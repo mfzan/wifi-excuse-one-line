@@ -4,8 +4,8 @@ import os
 
 EXCUSE = (
     "I didn't drop, I quit: 47 tabs, a 9GB update, and your cousin "
-    "torrenting in 4K \u2014 I chose peace, and the blinking lights "
-    "were me saying no."
+    "torrenting in 4K \u2014 I chose peace, the lights were me "
+    "blinking 'no'."
 )
 
 
